@@ -12,8 +12,9 @@ One sentence, one upgrade, plain text.
 import os
 
 LINE = (
-    "Crack a raw egg into the just-drained noodles and toss hard off the heat "
-    "until the yolk melts into a rich, silky golden sauce that clings to every strand."
+    "Whisk an egg yolk with the seasoning packet and noodle water, then toss "
+    "through drained noodles off the heat until it turns glossy, savory and "
+    "golden, clinging to every strand."
 )
 
 
@@ -22,7 +23,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE + "\n")
+        f.write(LINE)
 
 
 if __name__ == "__main__":
